@@ -502,6 +502,7 @@
 
   /* ── NEU-BANNER ÜBER DEN PROJEKTEN ── */
   .feature { display: block; aspect-ratio: 21 / 9; margin-bottom: 14px; cursor: pointer; scroll-margin-top: 90px; }
+  .bento + .feature { margin-top: 14px; }
   .feature-media { position: absolute; inset: 0; }
   .feature-media video { transition: transform 0.8s cubic-bezier(.2,.7,.2,1); }
   .feature:not(.playing):hover .feature-media video { transform: scale(1.02); }
@@ -572,7 +573,7 @@
   </div>
   <div class="wrap hero-content">
     <div>
-      <a class="hero-new" href="#rocket-car"><b>Neu</b>Rocket Car – KI-Film ansehen →</a>
+      <a class="hero-new" href="#nedao"><b>Neu</b>Nedao – Weihnachtsfilm ansehen →</a>
       <div class="hero-eyebrow"><b>CGI · VIDEO · KI</b> Wien, seit 2007</div>
       <h1 class="display"><span class="l">Jenseits des</span><span class="l">Machbaren.</span></h1>
       <p class="hero-sub">Fotorealistische Produktbilder und Filme, die nicht gedreht werden, sondern entstehen: präzise in CGI, wenn es auf das Produkt ankommt, und schnell mit KI, wenn es um ganze Welten geht. Für Unternehmen und Agenturen mit hohem Anspruch.</p>
@@ -655,8 +656,8 @@
       </div>
     </div>
 
-    <!-- NEU-BANNER: stumme Schleife web/rocket-loop-*.mp4 (nur das Raketenauto – die Pointe bleibt im Film).
-         Klick startet den Vimeo-Film mit Ton an derselben Stelle. Kommt ein neues Projekt, übernimmt es diesen Platz. -->
+    <!-- FILM-BANNER Rocket Car: stumme Schleife web/rocket-loop-*.mp4 (nur das Raketenauto – die Pointe bleibt im Film).
+         Klick startet den Vimeo-Film mit Ton an derselben Stelle. Der "Neu"-Hinweis im Hero zeigt seit Dezember 2026 auf Nedao (#nedao). -->
     <div class="card feature" id="rocket-car" data-vloop-card>
       <div class="feature-media vloop" data-vloop="https://player.vimeo.com/video/1247016149?h=0d3dab7145&amp;title=0&amp;byline=0&amp;portrait=0&amp;autoplay=1" data-title="Rocket Car – KI-Film">
         <video muted loop playsinline preload="none" poster="web/rocket-loop-poster.jpg" data-lg="web/rocket-loop-1080.mp4" data-sm="web/rocket-loop-720.mp4" aria-hidden="true"></video>
@@ -664,7 +665,7 @@
       </div>
       <div class="feature-shade"></div>
       <div class="feature-body">
-        <span class="feature-badge">Neu · KI-Film</span>
+        <span class="feature-badge">KI-Film</span>
         <h3 class="display feature-title">Rocket Car.</h3>
         <p class="feature-meta">900 km/h über einen ausgetrockneten See – und eine Pointe am Schluss. Komplett mit KI, Kamera und Timing aus einem 3D-Blockout.</p>
         <div class="feature-btns">
@@ -694,7 +695,28 @@
         <span class="tile-title">„What Else?“</span>
         <span class="tile-meta">KI-Film · Eigenprojekt</span>
       </a>
+    </div>
 
+    <!-- FILM-BANNER Nedao (Dezember 2026): stumme Schleife web/nedao-loop-*.mp4, Szenen von Robert ausgewählt.
+         Klick startet den Vimeo-Film mit Ton. Die Endkarte (Robert mit dem echten Nedao) gehört nicht hierher. -->
+    <div class="card feature" id="nedao" data-vloop-card>
+      <div class="feature-media vloop" data-vloop="https://player.vimeo.com/video/1254784493?title=0&amp;byline=0&amp;portrait=0&amp;autoplay=1" data-title="Nedao – KI-Film">
+        <video muted loop playsinline preload="none" poster="web/nedao-loop-poster.jpg" data-lg="web/nedao-loop-1080.mp4" data-sm="web/nedao-loop-720.mp4" aria-hidden="true"></video>
+        <span class="vloop-sound" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11.5 6l3 4M14.5 6l-3 4"/></svg>Ton aus</span>
+      </div>
+      <div class="feature-shade"></div>
+      <div class="feature-body">
+        <span class="feature-badge">Neu · KI-Film</span>
+        <h3 class="display feature-title">Nedao.</h3>
+        <p class="feature-meta">Ein Großvater mit Demenz, seine Enkelin und ein Pferd, das es wirklich gab. Eine Weihnachtsgeschichte, komplett mit KI erzählt.</p>
+        <div class="feature-btns">
+          <button type="button" class="btn btn-accent feature-play"><svg viewBox="0 0 16 16"><path d="M5 3l8 5-8 5z" fill="currentColor"/></svg>Film mit Ton</button>
+          <a class="btn btn-ghost" href="projekt-nedao.html">Making-of ansehen</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="bento">
       <a class="card tile t-third" href="projekt-xr1.html" aria-label="XR1 Akku-Schrauber: Projektseite">
         <img src="XR1/Side-Main.jpg" alt="XR1 Akku-Schrauber, CGI-Produktvisualisierung" loading="lazy">
         <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
